@@ -84,7 +84,3 @@ pytest tests/ -v
 
 [Dmitriy Kabanov](https://github.com/DmitriyKabanov-AI)
 ```
-
-### Как применить
-
-Скопируйте этот текст и сохраните в файл `README.md` в корне проекта `numpy_analysis_project` (замените существующий пустой файл). После этого можно коммитить и пушить на GitHub.
